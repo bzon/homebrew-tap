@@ -5,20 +5,20 @@
 class SpecViewer < Formula
   desc "Local markdown viewer with syntax highlighting, TOC, themes, and search"
   homepage "https://github.com/bzon/spec-viewer"
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/bzon/spec-viewer/releases/download/v0.2.1/spec-viewer_darwin_amd64.tar.gz"
-      sha256 "b4d8ba10f0778c575e878cb37a51537780601f372f3bc0a989f724fe73c77155"
+      url "https://github.com/bzon/spec-viewer/releases/download/v0.2.2/spec-viewer_darwin_amd64.tar.gz"
+      sha256 "1770be965cff311fb282cb69de571fe94d876fb5d4064dae96335343af578caa"
 
       define_method(:install) do
         bin.install "spec-viewer"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/bzon/spec-viewer/releases/download/v0.2.1/spec-viewer_darwin_arm64.tar.gz"
-      sha256 "b828f2e948a6da35fdeecff339d6b2b10dc95542ebbd48afd2351282b80928e1"
+      url "https://github.com/bzon/spec-viewer/releases/download/v0.2.2/spec-viewer_darwin_arm64.tar.gz"
+      sha256 "a850466e1016118670df0566d68956883acf80b8b5f9b59f45b41322e7b4b7a6"
 
       define_method(:install) do
         bin.install "spec-viewer"
@@ -28,15 +28,15 @@ class SpecViewer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bzon/spec-viewer/releases/download/v0.2.1/spec-viewer_linux_amd64.tar.gz"
-      sha256 "0abdec4c33e5613390940883474385e879d64ce9699bdb8aa9f73af0fe270bd4"
+      url "https://github.com/bzon/spec-viewer/releases/download/v0.2.2/spec-viewer_linux_amd64.tar.gz"
+      sha256 "93a71b1ec40a0a762c1feab17d69bb7f329885a45ff5bd7ca604ade4f388f6a6"
       define_method(:install) do
         bin.install "spec-viewer"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bzon/spec-viewer/releases/download/v0.2.1/spec-viewer_linux_arm64.tar.gz"
-      sha256 "27524d464d254518e3dfe3b25c0c47f6d1264917a4fe8602e064360582574a96"
+      url "https://github.com/bzon/spec-viewer/releases/download/v0.2.2/spec-viewer_linux_arm64.tar.gz"
+      sha256 "c536e78ac5303c8a0c4b4fabfdbd198b8fb95080376877a4dc230d8d338b6522"
       define_method(:install) do
         bin.install "spec-viewer"
       end
